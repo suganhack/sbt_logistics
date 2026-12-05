@@ -1,0 +1,113 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "autoname": "LOD-.#####.-.DD.-.MM.-.YY.",
+ "creation": "2026-10-18 15:15:23.638536",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "customer_sbt",
+  "driver_sbt",
+  "column_break_bbvf",
+  "date",
+  "column_break_gbma",
+  "from",
+  "column_break_lgmt",
+  "to",
+  "section_break_zbhz",
+  "track_type",
+  "amount"
+ ],
+ "fields": [
+  {
+   "fieldname": "column_break_bbvf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_lgmt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "from",
+   "fieldtype": "Link",
+   "label": "From",
+   "options": "Locations"
+  },
+  {
+   "fieldname": "to",
+   "fieldtype": "Link",
+   "label": "TO",
+   "options": "Locations"
+  },
+  {
+   "fieldname": "column_break_gbma",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_zbhz",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "track_type",
+   "fieldtype": "Link",
+   "label": "track type",
+   "options": "Truck Type"
+  },
+  {
+   "fieldname": "driver_sbt",
+   "fieldtype": "Link",
+   "label": "Driver SBT",
+   "options": "DRIVERS"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "label": "Amount",
+   "options": "cash"
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "date"
+  },
+  {
+   "fieldname": "customer_sbt",
+   "fieldtype": "Link",
+   "label": "Customer SBT",
+   "options": "CUSTOMER DATA"
+  }
+ ],
+ "grid_page_length": 50,
+ "links": [],
+ "modified": "2026-12-02 15:38:09.262086",
+ "modified_by": "Administrator",
+ "module": "SBT logistics",
+ "name": "BOOKING-SBT",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [
+  {
+   "color": "Green",
+   "title": "pending"
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "creation": "2026-12-04 14:26:18.630195",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "sbt_booking_lod",
+  "driver",
+  "column_break_sosy",
+  "from",
+  "logistic",
+  "column_break_eiyv",
+  "to",
+  "truck_type",
+  "section_break_klsp",
+  "sbt_booking_payment",
+  "column_break_bwbs",
+  "advance_payment",
+  "column_break_ttop",
+  "balance_amount",
+  "section_break_hibn",
+  "pod_reseved"
+ ],
+ "fields": [
+  {
+   "fieldname": "sbt_booking_lod",
+   "fieldtype": "Link",
+   "label": "SBT BOOKING LOD",
+   "options": "BOOKING-SBT"
+  },
+  {
+   "fieldname": "section_break_klsp",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fetch_from": "sbt_booking_lod.amount",
+   "fieldname": "sbt_booking_payment",
+   "fieldtype": "Currency",
+   "label": "SBT BOOKING PAYMENT",
+   "options": "BOOKING-SBT"
+  },
+  {
+   "fieldname": "column_break_bwbs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "advance_payment",
+   "fieldtype": "Currency",
+   "label": "ADVANCE PAYMENT"
+  },
+  {
+   "fieldname": "column_break_ttop",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "balance_amount",
+   "fieldtype": "Currency",
+   "label": "BALANCE AMOUNT",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_sosy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_eiyv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_hibn",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "pod_reseved",
+   "fieldtype": "Attach",
+   "label": "POD RESEVED"
+  },
+  {
+   "fetch_from": "sbt_booking_lod.driver_sbt",
+   "fieldname": "driver",
+   "fieldtype": "Link",
+   "label": "DRIVER",
+   "options": "DRIVERS",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "sbt_booking_lod.from",
+   "fieldname": "from",
+   "fieldtype": "Link",
+   "label": "FROM",
+   "options": "Locations",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "sbt_booking_lod.to",
+   "fieldname": "to",
+   "fieldtype": "Link",
+   "label": "TO",
+   "options": "Locations",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "sbt_booking_lod.customer_sbt",
+   "fieldname": "logistic",
+   "fieldtype": "Link",
+   "label": "LOGISTIC",
+   "options": "CUSTOMER DATA",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "sbt_booking_lod.track_type",
+   "fieldname": "truck_type",
+   "fieldtype": "Link",
+   "label": "TRUCK TYPE",
+   "options": "Truck Type",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "links": [],
+ "modified": "2026-12-04 16:42:32.759759",
+ "modified_by": "Administrator",
+ "module": "SBT logistics",
+ "name": "balance amount",
+ "naming_rule": "By script",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,110 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "creation": "2026-11-17 11:06:36.301439",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "driver_name",
+  "phone_no",
+  "aadhar_no",
+  "pan_card_no",
+  "account_no_or_gpay_upi_id",
+  "truck_no",
+  "column_break_dmey",
+  "photo",
+  "aadhr_photo",
+  "pan_card_photo",
+  "scaner_or_account_book",
+  "truck_photo"
+ ],
+ "fields": [
+  {
+   "fieldname": "aadhar_no",
+   "fieldtype": "Data",
+   "label": "AADHAR NO"
+  },
+  {
+   "fieldname": "pan_card_no",
+   "fieldtype": "Data",
+   "label": "PAN CARD NO"
+  },
+  {
+   "fieldname": "account_no_or_gpay_upi_id",
+   "fieldtype": "Data",
+   "label": "ACCOUNT NO OR GPAY UPI ID"
+  },
+  {
+   "fieldname": "truck_no",
+   "fieldtype": "Data",
+   "label": "TRUCK NO"
+  },
+  {
+   "fieldname": "column_break_dmey",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "photo",
+   "fieldtype": "Attach",
+   "label": "PHOTO"
+  },
+  {
+   "fieldname": "aadhr_photo",
+   "fieldtype": "Attach",
+   "label": "AADHR PHOTO "
+  },
+  {
+   "fieldname": "pan_card_photo",
+   "fieldtype": "Attach",
+   "label": "PAN CARD PHOTO"
+  },
+  {
+   "fieldname": "scaner_or_account_book",
+   "fieldtype": "Attach",
+   "label": "SCANER OR ACCOUNT BOOK"
+  },
+  {
+   "fieldname": "truck_photo",
+   "fieldtype": "Attach",
+   "label": "TRUCK PHOTO"
+  },
+  {
+   "fieldname": "driver_name",
+   "fieldtype": "Data",
+   "label": "DRIVER NAME "
+  },
+  {
+   "fieldname": "phone_no",
+   "fieldtype": "Data",
+   "label": "PHONE NO "
+  }
+ ],
+ "grid_page_length": 50,
+ "links": [],
+ "modified": "2026-12-04 09:59:37.123677",
+ "modified_by": "Administrator",
+ "module": "SBT logistics",
+ "name": "DRIVERS",
+ "naming_rule": "By script",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "route": "DRIVERS",
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
