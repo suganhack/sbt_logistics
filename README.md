@@ -7,9 +7,11 @@ SBT logistics
 You can install this app using the [bench](https://github.com/frappe/bench) CLI:
 
 ```bash
-cd $PATH_TO_YOUR_BENCH
-bench get-app $URL_OF_THIS_REPO --branch suganhacker
-bench install-app sbt_logistics
+bench get-app --branch suganhacker https://github.com/suganhack/sbt_logistics.git
+bench --site your-site-name install-app sbt_logistics
+bench --site your-site-name migrate
+bench build
+bench restart
 ```
 
 ### Contributing
